@@ -1,5 +1,5 @@
 ## How to configure Muse Glimmer 1.5 ISTA quantitization on 16GB VRAM AMD GPU
-I tried this on a Linux with AMD Radeon rx9070xt with 16 GB of VRAM at 50 to 70 Tokens a second.
+I tried this on a Linux with AMD Radeon rx9070xt with 16 GB of VRAM at 50 to 70 Tokens a second with 256 K of context window.
 
 ## Desciption
 This are my personal instructions on how to run the Muse Glimmer 1.5 ISTA version on a 16 GB GPU GPU from AMD. The ISTA Institute is an Austrian (European) institute and the Muse model is from I beleave from Facebook or Meta.
