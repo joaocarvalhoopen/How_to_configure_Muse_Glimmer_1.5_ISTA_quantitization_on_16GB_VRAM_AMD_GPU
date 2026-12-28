@@ -11,13 +11,13 @@ The hardware was a CPU Intel core ultra with 8 p-cores and 16 e-cores and a AMD 
 mkdir -p ~/models/muse-glimmer-ISTA_2
 cd ~/models/muse-glimmer-ISTA_2
 
-# Modelo principal GSQ-RCO IQ3_XXS (ISTA-DASLab)
+# Main model GSQ-RCO IQ3_XXS (ISTA-DASLab)
 wget -c https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF/resolve/main/Muse-Glimmer-1.5-30B-GSQ-RCO-IQ3_XXS.gguf
 
-# Projetor de visão mmproj BF16 (ISTA-DASLab)
+# Video model mmproj BF16 (ISTA-DASLab)
 wget -c https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF/resolve/main/mmproj-Muse-Glimmer-1.5-30B-BF16.gguf
 
-# (Em alternativa ao de cima, caso prefira o draft Q4_K do ISTA-DASLab:)
+# DFLASH_2 draft Q4_K from ISTA-DASLab.
 wget -c https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF/resolve/main/dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf
 
 ```
